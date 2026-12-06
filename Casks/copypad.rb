@@ -1,7 +1,6 @@
 # Homebrew Cask for CopyPad — lives in umkasanki/homebrew-tap as
-# Casks/copypad.rb. The release workflow does NOT update it: after a release
-# is published, set `version` and `sha256` (of the release .dmg) here by hand,
-# then commit and push this tap.
+# Casks/copypad.rb. The CopyPad release workflow bumps `version` and `sha256`
+# only (when the TAP_TOKEN secret is set); change anything else here by hand.
 #
 # Install (users):
 #   brew tap umkasanki/tap
