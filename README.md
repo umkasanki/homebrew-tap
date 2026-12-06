@@ -19,3 +19,12 @@ xattr -dr com.apple.quarantine /Applications/AllyClicker.app
 
 Then grant Accessibility:
 **System Settings → Privacy & Security → Accessibility → enable AllyClicker.**
+
+## CopyPad
+
+[CopyPad](https://github.com/umkasanki/CopyPad) keeps CLI commands in plain
+Markdown files and copies any command with one click.
+
+```bash
+brew install --cask copypad
+```
