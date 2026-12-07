@@ -7,8 +7,8 @@
 #   brew trust umkasanki/tap        # third-party taps must be trusted once
 #   brew install --cask copypad
 cask "copypad" do
-  version "0.2.0"
-  sha256 "be9464b89d7b156d0b50d301cdb7d23a6f5fd54d9eb1bb68cb0ecfcaae8d6f8a"
+  version "0.2.1"
+  sha256 "a6e4638eb65f38bd7f11a6d4be1ba7a376722a4a598e7c97bcf1f36d8fad1e43"
 
   url "https://github.com/umkasanki/CopyPad/releases/download/v#{version}/CopyPad-#{version}.dmg"
   name "CopyPad"
