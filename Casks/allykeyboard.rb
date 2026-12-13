@@ -8,8 +8,8 @@
 #   brew trust umkasanki/tap        # third-party taps must be trusted once
 #   brew install --cask allykeyboard
 cask "allykeyboard" do
-  version "1.10.3"
-  sha256 "d3046e25f597899a7089a00534b106eb684c266de07f3532b51e9ee7aaa3be00"
+  version "1.10.4"
+  sha256 "1edbb75e3d0a0379a4dbbdf3163c68eb6863144e0b8e671d552b949d755c65e8"
 
   url "https://github.com/umkasanki/ally-keyboard/releases/download/v#{version}/AllyKeyboard-#{version}.dmg"
   name "AllyKeyboard"
