@@ -1,6 +1,6 @@
 cask "allyclicker" do
-  version "0.2.10"
-  sha256 "ed24e14b002690aa2460a44a6051b4111991607b05282a27dfcd5dc720e58742"
+  version "0.2.11"
+  sha256 "991c7d8d966c37e4c41c5ace5dffd8c561a225a76e0b341f9f7071001671b344"
 
   url "https://github.com/umkasanki/ally-clicker/releases/download/v#{version}/AllyClicker-#{version}.dmg"
   name "AllyClicker"
